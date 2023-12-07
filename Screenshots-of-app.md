@@ -35,4 +35,6 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/settings_buzzcut.jpg" width=25%>
 
-# code blocks
+### code for settings screen
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/settings_code_buzzcut.png" width=60%>
