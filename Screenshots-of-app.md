@@ -23,6 +23,10 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/camerascreen_buzzcut.jpg" width=25%>
 
+### code for camera screen
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/camerascreen_code_buzzcut.png" width=60%>
+
 ## picture extension screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/pictureextension_buzzcut.jpg" width=25%>
