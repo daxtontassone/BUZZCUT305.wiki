@@ -39,6 +39,10 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/pictureextension_buzzcut.jpg" width=25%>
 
+### code for picture exension screen
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/userfeedpicextension_code_buzzcut.png" width=60%>
+
 ## settings screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/settings_buzzcut.jpg" width=25%>
