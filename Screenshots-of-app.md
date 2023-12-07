@@ -7,6 +7,10 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/signin_buzzcut.png" width=25%>
 
+### code for signup/signin screen
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/signupin_code_buzzcut.png" width=60%>
+
 ## profile screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilescreen_buzzcut.jpg" width=25%>
