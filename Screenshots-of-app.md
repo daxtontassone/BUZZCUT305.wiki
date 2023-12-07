@@ -1,8 +1,26 @@
 # pictures
 ## signup screen
-[[https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/signup_buzzcut.png]]
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/signup_buzzcut.png" width=25%>
+
 ## signin screen
-[[https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/signin_buzzcut.png]]
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/signin_buzzcut.png" width=25%>
+
+## profile screen
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilescreen_buzzcut.jpg" width=25%>
+
 ## camera screen
-[([https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/camerascreen_buzzcut.jpg]] = 100x100)
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/camerascreen_buzzcut.jpg" width=25%>
+
+## picture extension screen
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/pictureextension_buzzcut.jpg" width=25%>
+
+## settings screen
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/settings_buzzcut.jpg" width=25%>
+
 # code blocks
