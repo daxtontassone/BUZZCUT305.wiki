@@ -15,6 +15,10 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilescreen_buzzcut.jpg" width=25%>
 
+### code for profile screen
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilescreen_code_buzzcut.png" width=60%>
+
 ## camera screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/camerascreen_buzzcut.jpg" width=25%>
