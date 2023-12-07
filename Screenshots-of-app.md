@@ -11,6 +11,14 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/signupin_code_buzzcut.png" width=60%>
 
+## userfeed screen
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/userfeedscreen_buzzcut.jpg" width=25%>
+
+### code for userfeed screen
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/userfeedscreen_code_buzzcut.png" width=60%>
+
 ## profile screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilescreen_buzzcut.jpg" width=25%>
