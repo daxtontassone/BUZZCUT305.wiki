@@ -21,6 +21,8 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilesetup_code_buzzcut.png" width=80%>
 
+#### Advanced blocks
+
 ## userfeed screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/userfeedscreen_buzzcut.jpg" width=25%>
@@ -58,6 +60,16 @@
 ### code for picture exension screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/userfeedpicextension_code_buzzcut.png" width=75%>
+
+#### Advanced blocks
+
+## Map screen
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/mapscreen_buzzcut.jpg" width=25%>
+
+### code for map screen
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/mapscreen_code_buzzcut.png" width=60%>
 
 #### Advanced blocks
 
