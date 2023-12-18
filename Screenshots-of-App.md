@@ -13,6 +13,14 @@
 
 #### Advanced blocks
 
+## profile setup screen
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilesetup_buzzcut.png" width=25%>
+
+### code for setup screen
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilesetup_code_buzzcut.png" width=60%>
+
 ## userfeed screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/userfeedscreen_buzzcut.jpg" width=25%>
