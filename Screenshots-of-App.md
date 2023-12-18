@@ -97,9 +97,9 @@
   - Sets selected post ID variable to selected image
   - Sets selected user ID from getting the post ID and works back into the RTDB
   - Exit button variable is set to "Profile" screen
-  - program navigates to the User Feed Picture Extension screen
+  - Program navigates to the User Feed Picture Extension screen
 - Post button
-  - navigates to camera screen for quick access
+  - Navigates to camera screen for quick access
 - Profile extension
   - Includes same functionality with some exceptions:
     - The user ID is the selected user ID from the feed
@@ -137,11 +137,11 @@
   - User is navigated to the profile screen to see their new post
 
 
-## picture extension screen
+## Picture extension screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/pictureextension_buzzcut.jpg" width=25%>
 
-### code for picture exension screen
+### Code for picture exension screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/userfeedpicextension_code_buzzcut.png" width=100%>
 
@@ -173,19 +173,33 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/mapscreen_buzzcut.jpg" width=25%>
 
-### code for map screen
+### Code for map screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/mapscreen_code_buzzcut.png" width=100%>
 
 #### Description of advanced blocks
 
-## settings screen
+## Settings screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/settings_buzzcut.jpg" width=25%>
 
-### code for settings screen
+### Code for settings screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/settings_code_buzzcut.png" width=100%>
 
 #### Description of advanced blocks
 
+- Upload buttons
+  - Updates the RTDB values for the following:
+    - displayname
+    - description
+    - profileimage
+- Signout button
+  - Uses Google Firebase API to sign out
+  - Navigates user to sign up/in screen
+- Reset password button
+  - Uses Google Firebase API to sent an email to the user
+- DELETE button
+  - The changes made during this process are final
+  - Nullifies any detail in the RTDB that has the user's userID attached to it
+  - Will require the user to sign in again after pressing the confirmation button
