@@ -19,7 +19,7 @@
 
 ### code for setup screen
 
-<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilesetup_code_buzzcut.png" width=80%>
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilesetup_code_buzzcut.png" width=100%>
 
 #### Advanced blocks
 
