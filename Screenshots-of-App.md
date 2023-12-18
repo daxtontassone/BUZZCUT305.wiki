@@ -179,6 +179,36 @@
 
 #### Description of advanced blocks
 
+- Search selected area
+  - Uses the built in location sensor blocks with added functionality according to the Google Maps API
+    - places variable is hard coded to search for "haircut OR stylist OR barber", which searches using Google Maps search queries
+    - The radius is also hardcoded, and does not seem to be entirely functional
+    - The latitude and longitude are selected as the current location of the map's focus. This can change by clicking and dragging the map
+    - The page token is unused and the language is English
+    - This returns the results, which is a formatted list of JSON object that can be read
+  - The error messages are self explanatory
+  - call deleteAllMarkers removes current markers (if any) from the current map
+  - Calling add markers to map, which will be described after
+- Search near me
+  - Uses the built in location sensor blocks
+    - Uses the sensors to get your location and returns the latitude and longitude of your location (other values are unused)
+  - Uses the built in location sensor blocks with added functionality according to the Google Maps API
+    - places variable is hard coded to search for "haircut OR stylist OR barber", which searches using Google Maps search queries
+    - The radius is also hardcoded, and does not seem to be entirely functional
+    - The latitude and longitude are selected as your current location, which was retrieved in the previous function
+    - The page token is unused and the language is English
+    - This returns the results, which is a formatted list of JSON object that can be read
+  - The error messages are self explanatory
+  - call deleteAllMarkers removes current markers (if any) from the current map
+  - Calling add markers to map, which will be described after
+  - The embedded map is then set to focus on your location
+- add markers to map
+  - This function loops through the results (list of formatted JSON objects)
+  - From that JSON object, it calls the addMarker function from the maps embed (this adds a colored marker to show information on a specific location)
+    - This function takes in latitude, longitude, the title of the location, a description, and the pinColor (hardcoded to be red). All other values are taken from the formatted JSON object, which contains all of the information from a Google Maps Places API call. We use the name of the location, the description is a string containing the address, rating, and the latitude and longitude 
+    - This then adds a marker for each JSON object, showing all relevant local shops with their address, name, and rating to view
+  - Then the markers are visible on the map in the locations they were pulled from
+
 ## Settings screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/settings_buzzcut.jpg" width=25%>
