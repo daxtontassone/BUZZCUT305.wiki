@@ -22,6 +22,14 @@
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilesetup_code_buzzcut.png" width=100%>
 
 #### Advanced blocks
+- When screen is opened:
+  - Program checks to see if the user has saved username and password
+  - If yes, the credentials are put into the proper textboxes
+- Google firebase api
+  - For the sign up function the firebase api takes the username and password inputs and puts them into their servers then asks the user to begin the verification process
+  - For the sign in function the firebase api attempts to match what it has on its servers
+    - Once matched the app will take you to your profile screen if user is a returning profile
+    - If user has no profile, the function will direct the new user to the profile setup screen
 
 ## userfeed screen
 
