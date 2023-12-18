@@ -40,6 +40,8 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/userfeedscreen_code_buzzcut.png" width=80%>
 
+#### Description of advanced blocks
+
 - When the screen is opened:
   - All rows are deleted from the data table feed_displays, which stores information for all posts in the database
   - If there are posts, then get all posts from the "posts" top-level object in the database. Each post is the unique ID of the post, created when posting
@@ -50,8 +52,6 @@
   - Set those values into the selected_post_id and the selected_user_id
   - Set the exit variable to the current page (allows for back travel in navigation windows)
   - Navigate to the User Feed Picture Extension screen, with the selected_post_id and selected_user_id as variables to show information on that screen
-
-#### Description of advanced blocks
 
 ## profile screen
 
