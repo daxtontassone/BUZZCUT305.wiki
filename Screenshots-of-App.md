@@ -41,6 +41,10 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilescreen_code_buzzcut.png" width=60%>
 
+### code for profile screen extension
+
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilescreenext_code_buzzcut.png" width=60%>
+
 #### Advanced blocks
 
 ## camera screen
