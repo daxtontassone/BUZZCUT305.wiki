@@ -81,6 +81,31 @@
 
 #### Description of advanced blocks
 
+- When screen is opened:
+  - Program checks to see if user has filled out barber details
+    - If items are null, barber details are not shown
+    - If items are not null, the details will be set visible directly under the user details
+  - The cloud variables in the user section of the RTDB listed below will be displayed:
+    - displayname
+    - profileimage
+    - description
+    - barbershopName
+    - barbershopLocation
+  - The program then checks to see if the posts list in the user section of the RTDB is not null
+    - If available, it will parse the list for post IDs and display them in the post display
+- When item from dataviewer grid is selected
+  - Sets selected post ID variable to selected image
+  - Sets selected user ID from getting the post ID and works back into the RTDB
+  - Exit button variable is set to "Profile" screen
+  - program navigates to the User Feed Picture Extension screen
+- Post button
+  - navigates to camera screen for quick access
+- Profile extension
+  - Includes same functionality with some exceptions:
+    - The user ID is the selected user ID from the feed
+    - Using the selected user ID, the program grabs all details required 
+    - No post button included
+
 ## camera screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/camerascreen_buzzcut.jpg" width=25%>
