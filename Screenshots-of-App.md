@@ -1,13 +1,13 @@
-# pictures
-## signup screen
+# Pictures
+## Signup screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/signup_buzzcut.png" width=25%>
 
-## signin screen
+## Signin screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/signin_buzzcut.png" width=25%>
 
-### code for signup/signin screen
+### Code for signup/signin screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/signupin_code_buzzcut.png" width=80%>
 
@@ -22,11 +22,11 @@
     - Once matched the app will take you to your profile screen if user is a returning profile
     - If user has no profile, the function will direct the new user to the profile setup screen
 
-## profile setup screen
+## Profile setup screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilesetup_buzzcut.png" width=25%>
 
-### code for setup screen
+### Code for setup screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilesetup_code_buzzcut.png" width=100%>
 
@@ -46,11 +46,11 @@
   - This button checks to see if each Boolean set is true
   - If all Booleans are true, the user can navigate to the profile screen
 
-## userfeed screen
+## Userfeed screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/userfeedscreen_buzzcut.jpg" width=25%>
 
-### code for userfeed screen
+### Code for userfeed screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/userfeedscreen_code_buzzcut.png" width=80%>
 
@@ -67,15 +67,15 @@
   - Set the exit variable to the current page (allows for back travel in navigation windows)
   - Navigate to the User Feed Picture Extension screen, with the selected_post_id and selected_user_id as variables to show information on that screen
 
-## profile screen
+## Profile screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilescreen_buzzcut.jpg" width=25%>
 
-### code for profile screen
+### Code for profile screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilescreen_code_buzzcut.png" width=100%>
 
-### code for profile screen extension
+### Code for profile screen extension
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilescreenext_code_buzzcut.png" width=100%>
 
@@ -106,15 +106,36 @@
     - Using the selected user ID, the program grabs all details required 
     - No post button included
 
-## camera screen
+## Camera screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/camerascreen_buzzcut.jpg" width=25%>
 
-### code for camera screen
+### Code for camera screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/camerascreen_code_buzzcut.png" width=100%>
 
 #### Description of Advanced blocks
+
+- Capture button
+  - Uses camera app functionality
+  - Takes photograph with device camera
+  - Sets the variable img_URL to the proper URL
+  - Displays the image taken on the app
+- Upload from library button
+  - Uses file access functionality
+  - Sets the variable img_URL to the proper URL
+  - Displays image
+- Final upload button
+  - Calls Post_ID_creation API
+    - This generates a unique string hash value to upload with the post
+    - API is used for the picture extension screen functionality
+  - Sets the post_ID variable to the value from the API
+  - Sets the post description in the Google Firebase API
+  - The program checks to see if the user has any posts in the RTDB user section
+    - If their profile has posts, the post ID will join with the already made string
+    - If their profile has no posts, the post ID will fill in the empty section
+  - User is navigated to the profile screen to see their new post
+
 
 ## picture extension screen
 
