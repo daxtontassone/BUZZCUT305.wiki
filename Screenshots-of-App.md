@@ -32,6 +32,20 @@
 
 #### Description of advanced blocks
 
+- Upload buttons
+  - These are the buttons pressed to upload to the real-time database
+  - Puts whatever is in the textbox into the proper place in the user section of the RTDB
+- Addpic button
+  - Uses the camera app feature to set the profile picture
+  - Uploads photo url to RTDB under user section
+- Barber checkbox
+  - If toggled on, will make certain optional inputs visible:
+    1. Barbershop name
+    2. Barbershop location
+- Submit button
+  - This button checks to see if each Boolean set is true
+  - If all Booleans are true, the user can navigate to the profile screen
+
 ## userfeed screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/userfeedscreen_buzzcut.jpg" width=25%>
