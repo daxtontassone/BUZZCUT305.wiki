@@ -39,7 +39,7 @@
 
 ### code for profile screen
 
-<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilescreen_code_buzzcut.png" width=60%>
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilescreen_code_buzzcut.png" width=100%>
 
 ### code for profile screen extension
 
