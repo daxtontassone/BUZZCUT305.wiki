@@ -9,7 +9,7 @@
 
 ### code for signup/signin screen
 
-<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/signupin_code_buzzcut.png" width=60%>
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/signupin_code_buzzcut.png" width=80%>
 
 #### Advanced blocks
 
