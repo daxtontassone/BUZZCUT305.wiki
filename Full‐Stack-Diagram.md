@@ -16,11 +16,11 @@ graph TD
     G -->|Select Post| D
     G -->|Back to Profile| C
 
-    style A fill:#f96,stroke:#333,stroke-width:2px
-    style B fill:#f96,stroke:#333,stroke-width:2px
-    style C fill:#f96,stroke:#333,stroke-width:2px
-    style D fill:#f96,stroke:#333,stroke-width:2px
-    style E fill:#f96,stroke:#333,stroke-width:2px
-    style F fill:#f96,stroke:#333,stroke-width:2px
-    style G fill:#f96,stroke:#333,stroke-width:2px
+    style A fill:#f00,stroke:#000,stroke-width:2px
+    style B fill:#f00,stroke:#000,stroke-width:2px
+    style C fill:#f00,stroke:#000,stroke-width:2px
+    style D fill:#f00,stroke:#000,stroke-width:2px
+    style E fill:#f00,stroke:#000,stroke-width:2px
+    style F fill:#f00,stroke:#000,stroke-width:2px
+    style G fill:#f00,stroke:#000,stroke-width:2px
 ```
