@@ -40,6 +40,17 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/userfeedscreen_code_buzzcut.png" width=80%>
 
+- When the screen is opened:
+  - All rows are deleted from the data table feed_displays, which stores information for all posts in the database
+  - If there are posts, then get all posts from the "posts" top-level object in the database. Each post is the unique ID of the post, created when posting
+  - Loop through these posts and insert the image_url, description, and the post ID into the feed_displays table, which the data viewer grid can then read from
+
+- When an item in the data viewer grid is clicked:
+  - Get the post ID from the feed_displays table, and use it to get the post ID and the user ID that created the post
+  - Set those values into the selected_post_id and the selected_user_id
+  - Set the exit variable to the current page (allows for back travel in navigation windows)
+  - Navigate to the User Feed Picture Extension screen, with the selected_post_id and selected_user_id as variables to show information on that screen
+
 #### Description of advanced blocks
 
 ## profile screen
