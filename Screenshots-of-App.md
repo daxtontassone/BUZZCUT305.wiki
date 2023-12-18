@@ -11,7 +11,7 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/signupin_code_buzzcut.png" width=80%>
 
-#### Advanced blocks
+#### Description of advanced blocks
 
 - When screen is opened:
   - Program checks to see if the user has saved username and password
@@ -30,7 +30,7 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilesetup_code_buzzcut.png" width=100%>
 
-#### Advanced blocks
+#### Description of advanced blocks
 
 ## userfeed screen
 
@@ -40,7 +40,7 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/userfeedscreen_code_buzzcut.png" width=80%>
 
-#### Advanced blocks
+#### Description of advanced blocks
 
 ## profile screen
 
@@ -54,7 +54,7 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilescreenext_code_buzzcut.png" width=100%>
 
-#### Advanced blocks
+#### Description of advanced blocks
 
 ## camera screen
 
@@ -64,7 +64,7 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/camerascreen_code_buzzcut.png" width=100%>
 
-#### Advanced blocks
+#### Description of Advanced blocks
 
 ## picture extension screen
 
@@ -74,7 +74,7 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/userfeedpicextension_code_buzzcut.png" width=100%>
 
-#### Advanced blocks
+#### Description of advanced blocks
 
 ## Map screen
 
@@ -84,7 +84,7 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/mapscreen_code_buzzcut.png" width=100%>
 
-#### Advanced blocks
+#### Description of advanced blocks
 
 ## settings screen
 
@@ -94,5 +94,5 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/settings_code_buzzcut.png" width=100%>
 
-#### Advanced blocks
+#### Description of advanced blocks
 
