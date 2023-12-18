@@ -147,6 +147,28 @@
 
 #### Description of advanced blocks
 
+- When screen is opened
+  - The program checks if the barber credentials are not null
+    - If not null, the barber icon is visible
+  - The program checks if the stored variable userID is the same as the selected ID
+    - If they are the same, the post delete button will be placed at the bottom of the screen
+  - The cloud variables in the user and posts section of the RTDB listed below will be displayed:
+    - Variables from selected_user_id
+      - Profileimage
+      - Displayname
+    - Variables from selected_post_id
+      - Image
+      - Description
+- Post Delete button
+  - This is only available if the user ID matches the selected user ID variable
+  - Program creates list of posts from posts section under the users part of the RTDB
+  - This button will append the postID from the posts list in the users part of the RTDB
+  - If the list is empty
+    - Program sets the posts list to null
+  - If the list isn't empty after postID deletion
+    - The posts list updates in the RTDB
+  - Program sets the selected post ID variable to null and navigates to the exit variable screen
+
 ## Map screen
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/mapscreen_buzzcut.jpg" width=25%>
