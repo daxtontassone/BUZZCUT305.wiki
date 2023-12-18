@@ -49,7 +49,7 @@
 
 ### code for picture exension screen
 
-<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/userfeedpicextension_code_buzzcut.png" width=60%>
+<img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/userfeedpicextension_code_buzzcut.png" width=75%>
 
 #### Advanced blocks
 
