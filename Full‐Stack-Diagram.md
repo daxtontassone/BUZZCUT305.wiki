@@ -1,3 +1,22 @@
 # Full-Stack Diagram
 
 # Front-End Diagram
+
+```mermaid
+graph TD
+    A[Sign Up Screen] -->|Sign Up Success| B[Profile SetUp]
+    B --> C[Profile Screen]
+    C -->|Click on Post| D[User Feed Picture Extension]
+    C -->|Click on Camera| E[Camera Screen]
+    C -->|Click on Settings| F[Settings]
+    D -->|Back to Profile| C
+    E -->|Back to Profile| C
+    F -->|Back to Profile| C
+    
+    style A fill:#f96,stroke:#333,stroke-width:2px
+    style B fill:#f96,stroke:#333,stroke-width:2px
+    style C fill:#f96,stroke:#333,stroke-width:2px
+    style D fill:#f96,stroke:#333,stroke-width:2px
+    style E fill:#f96,stroke:#333,stroke-width:2px
+    style F fill:#f96,stroke:#333,stroke-width:2px
+```
