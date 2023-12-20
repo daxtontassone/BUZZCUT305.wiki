@@ -1,3 +1,72 @@
 # Database Schema
 
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "accounts": {
+      "type": "object",
+      "patternProperties": {
+        "^[A-Za-z0-9]{26}$": {
+          "type": "object",
+          "properties": {
+            "barber": {
+              "type": "object",
+              "properties": {
+                "barbershopLocation": {
+                  "type": "string"
+                },
+                "barbershopName": {
+                  "type": "string"
+                }
+              },
+              "required": ["barbershopLocation","barbershopName"]
+            },
+            "description": {
+              "type": "string"
+            },
+            "displayname": {
+              "type": "string"
+            },
+            "fullname": {
+              "type": "string"
+            },
+            "profileimage": {
+              "type": "string",
+              "format": "uri"
+            },
+            "posts": {
+              "type": "string"
+            }
+          },
+          "required": ["description", "displayname", "fullname", "profileimage","posts"]
+        }
+      }
+    },
+    "posts": {
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9]{8}-[a-z0-9]{4}-[a-z0-9]{4}-[a-z0-9]{4}-[a-z0-9]{12}$": {
+          "type": "object",
+          "properties": {
+            "user": {
+              "type": "string"
+            },
+            "image": {
+              "type": "string",
+              "format": "uri"
+            },
+            "description": {
+              "type": "string"
+            }
+          },
+          "required": ["user", "image", "description"]
+        }
+      }
+    },
+    "required": ["accounts", "posts"]
+  }
+}
+
+
 # Description of the Schema
