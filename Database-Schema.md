@@ -75,15 +75,15 @@
 The main layout of the database, as described above, is:
 
 - accounts
- - barber
-  - barbershopLocation
-  - barbershopName
- - description
- - displayname
- - fullname
- - profileimage
- - posts
+  - barber
+    - barbershopLocation
+    - barbershopName
+  - description
+  - displayname
+  - fullname
+  - profileimage
+  - posts
 - posts
- - user
- - image
- - description
+  - user
+  - image
+  - description
