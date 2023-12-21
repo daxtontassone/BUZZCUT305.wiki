@@ -75,6 +75,9 @@
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilescreen_code_buzzcut.png" width=100%>
 
+#### Description of advanced blocks
+
+
 ### Code for profile screen extension
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilescreenext_code_buzzcut.png" width=100%>
