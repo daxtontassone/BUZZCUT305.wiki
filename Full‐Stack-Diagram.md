@@ -10,12 +10,13 @@ graph TD
     C -->|Click on Camera| E[Camera Screen]
     C -->|Click on Settings| F[Settings]
     C -->|Click on Feed| G[User Feed Screen]
+    C -->|Click on Map| H[Map Screen]
     D -->|Back to Profile| C
     E -->|Back to Profile| C
     F -->|Back to Profile| C
     G -->|Select Post| D
     G -->|Back to Profile| C
-
+    H -->|Back to Profile| C
     style A fill:#f00,stroke:#000,stroke-width:2px
     style B fill:#f00,stroke:#000,stroke-width:2px
     style C fill:#f00,stroke:#000,stroke-width:2px
@@ -23,4 +24,6 @@ graph TD
     style E fill:#f00,stroke:#000,stroke-width:2px
     style F fill:#f00,stroke:#000,stroke-width:2px
     style G fill:#f00,stroke:#000,stroke-width:2px
+    style H fill:#f00,stroke:#000,stroke-width:2px
+
 ```
