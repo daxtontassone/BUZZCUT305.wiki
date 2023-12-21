@@ -77,6 +77,19 @@
 
 #### Description of advanced blocks
 
+- When the screen is opened:
+  - Check if the user is a barber or not
+  - If they are, make the barber icon, barber name, and barber location true
+  - Set display name, profile picture, description label, barber name, and barber address all from reading the firebase based on the user ID
+  - Delete all the rows in the table to make sure it is cleared
+  - If the user has posts in the Firebase, make a list of all the posts separated by ,
+  - Fill table 1 with the posts and descriptions
+  - Table 1 fills the data viewer grid
+
+- When an item in the data viewer grid is clicked:
+  - Set the variables selected post and selected user ID
+  - Set exit variable so the x button navigates you back to your profile
+  - Navigate to the User Feed Picture Extension
 
 ### Code for profile screen extension
 
