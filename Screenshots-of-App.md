@@ -90,7 +90,12 @@
   - Set the variables selected post and selected user ID
   - Set exit variable so the x button navigates you back to your profile
   - Navigate to the User Feed Picture Extension
-
+- This is the first screen (other than the setup screen) the user sees when they enter the app
+  - On the top left there is the Nav bar button, this will take the user to different screens such as:
+    - User Feed
+    - Camera
+    - Map
+    - Settings
 ### Code for profile screen extension
 
 <img src="https://github.com/daxtontassone/BUZZCUT305/blob/main/docs/profilescreenext_code_buzzcut.png" width=100%>
