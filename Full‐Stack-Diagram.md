@@ -1,7 +1,5 @@
 # Full-Stack Diagram
 
-# Front-End Diagram
-
 ```mermaid
 graph TD
     A[Sign Up Screen] -->|Sign Up Success| B[Profile SetUp]
